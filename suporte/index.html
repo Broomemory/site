@@ -2,16 +2,17 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#060A24">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Suporte · Cronofoco</title>
 <meta name="description" content="Ajuda para acessar o Cronofoco: código de acesso, e-mail da compra, microfone, progresso, reembolso e contato.">
 <link rel="canonical" href="https://www.broomemory.com.br/suporte/">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/cronofoco-icon-192.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/coruja-b-favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/coruja-b-icon-192.png">
+<link rel="apple-touch-icon" href="/assets/coruja-b-apple-touch-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#F4F6FA; --surface:#FFFFFF; --surface-2:#E9EEF6; --ink:#121A2C; --ink-muted:#5B6B85;
@@ -157,7 +158,43 @@
     .offer{padding:26px 20px;}
     section{padding-block:44px;}
   }
-</style><style>
+</style>
+<style>
+  /* Identidade Cronofoco 2026 (11/11): mesmas cores, fonte e componentes da página inicial. Só aparência; textos inalterados. */
+  :root:root:root{--bg:#060A24; --surface:#111B45; --surface-2:#0D1438; --ink:#FFFFFF; --ink-muted:#C2CAE5; --border:#28366D; --accent:#22D3EE; --accent-ink:#10172F; --accent-soft:rgba(34,211,238,.10); --accent-2:#22D3EE; --accent-3:#0D1438; --accent-grad:#A3E635; --shadow:0 8px 28px rgba(0,0,0,.28); color-scheme:dark;}
+  html{background:#060A24;}
+  body{font-family:'Montserrat',system-ui,-apple-system,sans-serif; color:#FFFFFF; background:radial-gradient(900px 600px at 85% 0%,#281E78 0%,transparent 60%) no-repeat, #060A24;}
+  h1,h2,h3,.mono{font-family:'Montserrat',system-ui,sans-serif; color:#FFFFFF;}
+  h1{font-weight:800;} h2,h3{font-weight:700;}
+  :focus-visible{outline:3px solid #67E8F9; outline-offset:3px; border-radius:6px;}
+  .topbar{background:rgba(6,10,36,.86); border-bottom:1px solid rgba(40,54,109,.6);}
+  .brand img.mark{width:36px; height:36px; border-radius:10px; box-shadow:none;}
+  .brand .name{font-family:'Montserrat',sans-serif; font-weight:800; letter-spacing:.06em; text-transform:uppercase; font-size:1.05rem; background:none; -webkit-background-clip:border-box; background-clip:border-box; color:#FFFFFF;}
+  .brand small{color:#22D3EE; letter-spacing:.24em;}
+  .btn{background:#A3E635; color:#10172F; box-shadow:none; border:1px solid transparent; border-radius:12px; min-height:44px; font-family:'Montserrat',sans-serif;}
+  .btn:hover{background:#B7F45B;}
+  .btn.secondary,.btn.ghost{background:transparent; color:#22D3EE; border:1px solid #22D3EE;}
+  .eyebrow{display:inline-flex; align-items:center; height:26px; padding:0 10px; border-radius:999px; border:1px solid #22D3EE; background:rgba(34,211,238,.08); color:#22D3EE; font-size:.72rem; letter-spacing:.08em;}
+  .lead{color:#C2CAE5;}
+  .legal .meta{color:#C2CAE5;}
+  .legal p,.legal li{color:#E6EAF7;}
+  .legal strong{color:#FFFFFF;}
+  .legal a,.note a{color:#22D3EE;}
+  .legal .tbl{border-color:#28366D; background:#111B45;}
+  .legal th{background:#0D1438; color:#FFFFFF;}
+  .legal th,.legal td{border-bottom-color:#28366D;}
+  .legal tr.odd td{background:rgba(255,255,255,.02);}
+  .faq-item{background:#111B45; border:1px solid #28366D; border-radius:14px; padding:0 20px; margin-top:8px;}
+  .faq-item summary{min-height:56px; align-items:center;}
+  .faq-item summary .plus{font-family:'Montserrat',sans-serif; color:#22D3EE; font-size:1.3rem;}
+  .faq-item p{margin:0 0 16px;}
+  .note{background:#0D1438; border:1px solid #28366D; border-left:4px solid #22D3EE; border-radius:12px;}
+  .step{background:#111B45; border-color:#28366D; border-radius:14px;}
+  .step::before{background:#A3E635; color:#10172F; font-family:'Montserrat',sans-serif; font-weight:800;}
+  footer{border-top:1px solid #28366D; margin-top:24px;}
+  footer nav a,footer a{color:#22D3EE;}
+</style>
+<style>
   .thanks{max-width:640px; margin:0 auto; padding-block:28px 40px;}
   .thanks h1{font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.15; margin:12px 0 12px;}
   .steps{counter-reset:s; display:grid; gap:12px; margin:26px 0;}
@@ -178,7 +215,7 @@
 <div class="wrap">
   <header class="topbar">
     <a class="brand" href="/" aria-label="Cronofoco, início">
-      <img class="mark" src="/assets/cronofoco-icon-68.png" width="34" height="34" alt="" aria-hidden="true">
+      <img class="mark" src="/assets/coruja-b-icon-68.png" width="34" height="34" alt="" aria-hidden="true">
       <span><span class="name">Cronofoco</span><small>by Broomemory</small></span>
     </a>
     <nav class="top-actions"><a class="btn sm js-login" href="https://app.broomemory.com.br/">Entrar</a></nav>
